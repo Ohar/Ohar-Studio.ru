@@ -21,7 +21,7 @@ const cvData = {
     salaries: ['от 200 к ₽ (ТК)', 'от 280 к ₽ (ИП)'],
     summaryLabel: 'О себе',
     summary: [
-      'Lead Frontend Engineer с 14+ годами опыта.',
+      'Lead Web Engineer с 14+ годами опыта.',
       'Разрабатывал высоконагруженные клиентские приложения для Яндекса, Wildberries и финтех-проектов.',
       'Использую в работе ИИ Codex (OpenAI) для генерация кода, спрайтов, доработок и аудита. Отдельные агентские инструкции и AGENTS.MD в процессе работы дополняю и расширяю правилами проекта для новых агентов.',
       'Специализируюсь на SPA-приложениях, сложной бизнес-логике, удобстве пользователей, производительности и визуализации данных.',
@@ -353,7 +353,7 @@ const cvData = {
     salaries: ['$3,000 net'],
     summaryLabel: 'About me',
     summary: [
-      'Lead Frontend Engineer with 14+ years of experience in JavaScript, TypeScript, React, and Vue.js.',
+      'Lead Web Engineer with 14+ years of experience in JavaScript, TypeScript, React, and Vue.js.',
       'I build complex web interfaces, internal platforms, dashboards, browser extensions, and data visualization tools.',
       'I have worked on products for Yandex, Wildberries, fintech companies, and international startups.',
       'My focus areas are SPA architecture, performance optimization, complex business logic, API/OAuth integrations, frontend security (JWT, CORS, XSS), and maintainable frontend systems.',

@@ -91,6 +91,9 @@ async function startStaticServer() {
 function printToPdf(chrome, url, pdfPath, profilePath, acceptLanguage) {
   const args = [
     "--headless=new",
+    "--no-first-run",
+    "--no-default-browser-check",
+    "--disable-background-networking",
     "--disable-gpu",
     "--no-pdf-header-footer",
     "--no-proxy-server",
@@ -106,20 +109,24 @@ function printToPdf(chrome, url, pdfPath, profilePath, acceptLanguage) {
   ]
 
   return new Promise((resolve, reject) => {
-    const child = spawn(chrome, args, { stdio: ["ignore", "ignore", "pipe"] })
+    const child = spawn(chrome, args, {
+      stdio: ["ignore", "ignore", "pipe"],
+      timeout: 25_000,
+      killSignal: "SIGKILL",
+    })
     let stderr = ""
 
     child.stderr.on("data", (chunk) => {
       stderr += chunk
     })
     child.once("error", reject)
-    child.once("exit", (code) => {
+    child.once("exit", (code, signal) => {
       if (code === 0) {
         resolve()
         return
       }
 
-      reject(new Error(`Chrome exited with code ${code}\n${stderr}`))
+      reject(new Error(`Chrome exited (${acceptLanguage}): ${signal ?? code}\n${stderr}`))
     })
   })
 }

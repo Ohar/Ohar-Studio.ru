@@ -538,7 +538,7 @@
 
         .CvPage {
           background: #ffffff;
-          font-size: 9.5px;
+          font-size: 12pt;
           line-height: 1.2;
         }
 
@@ -566,14 +566,14 @@
         }
 
         .CvPage h1 {
-          font-size: 24px;
+          font-size: 18pt;
           line-height: 1;
           white-space: nowrap;
         }
 
         .CvPage .head-info {
           display: grid;
-          grid-template-columns: max-content max-content;
+          grid-template-columns: max-content minmax(0, 1fr);
           justify-content: space-between;
           align-items: start;
           gap: 10px;
@@ -584,7 +584,7 @@
           grid-template-columns: 1fr;
           justify-items: end;
           gap: 3px;
-          width: max-content;
+          justify-self: end;
           margin: 0;
           padding: 4px 7px;
           border-left-width: 2px;
@@ -592,8 +592,8 @@
         }
 
         .CvPage .role {
-          font-size: 14px;
-          white-space: nowrap;
+          font-size: 14pt;
+          text-align: right;
         }
 
         .CvPage .compensation {
@@ -606,25 +606,25 @@
           max-width: none;
           margin-top: 5px;
           gap: 2px;
-          font-size: 9px;
+          font-size: 1em;
           line-height: 1.16;
         }
 
         .CvPage .salary {
           padding: 2px 5px;
-          font-size: 10px;
+          font-size: 1em;
           line-height: 1.1;
         }
 
         .CvPage .contact-list {
           gap: 3px;
-          font-size: 9px;
+          font-size: 1em;
         }
 
         .CvPage .contact-list strong {
           display: inline;
           margin-right: 4px;
-          font-size: 8px;
+          font-size: 1em;
         }
 
         .CvPage .meta {
@@ -632,7 +632,7 @@
           gap: 6px 12px;
           margin-top: 8px;
           padding: 0;
-          font-size: 9px;
+          font-size: 1em;
         }
 
         .CvPage .meta-item strong {
@@ -650,7 +650,7 @@
         .CvPage .section-title {
           gap: 8px;
           margin-bottom: 5px;
-          font-size: 10.5px;
+          font-size: 14pt;
           break-after: avoid;
         }
 
@@ -661,7 +661,7 @@
         }
 
         .CvPage .target h3 {
-          font-size: 13px;
+          font-size: 14pt;
         }
 
         .CvPage .target p {
@@ -686,7 +686,7 @@
 
         .CvPage .contacts .section-title {
           margin: 0;
-          font-size: 9px;
+          font-size: 1em;
           white-space: nowrap;
         }
 
@@ -695,8 +695,8 @@
         }
 
         .CvPage .contacts .target-list {
-          display: grid;
-          grid-template-columns: repeat(3, max-content);
+          display: flex;
+          flex-wrap: wrap;
           gap: 8px;
           margin-top: 0;
         }
@@ -708,35 +708,35 @@
         .CvPage .target-item strong {
           display: inline;
           margin-right: 3px;
-          font-size: 8px;
+          font-size: 1em;
         }
 
         .CvPage .entry {
-          grid-template-columns: 116px minmax(0, 1fr);
+          grid-template-columns: 165px minmax(0, 1fr);
           gap: 10px;
-          padding: 3px 0;
+          padding: 7px 0;
           break-inside: avoid;
           border-top-color: #e5e8ec;
         }
 
         .CvPage .period {
-          font-size: 9px;
+          font-size: 1em;
         }
 
         .CvPage .period strong {
           margin-bottom: 1px;
-          font-size: 9px;
+          font-size: 1em;
         }
 
         .CvPage .entry h3 {
-          font-size: 11px;
+          font-size: 13pt;
           line-height: 1.15;
           break-after: avoid;
         }
 
         .CvPage .company {
           margin-top: 1px;
-          font-size: 9px;
+          font-size: 1em;
         }
 
         .CvPage .entry p {
@@ -745,12 +745,12 @@
 
         .CvPage .stack {
           margin-top: 2px;
-          font-size: 9px;
+          font-size: 1em;
         }
 
         .CvPage .compact-history {
           display: grid;
-          grid-template-columns: repeat(4, minmax(0, 1fr));
+          grid-template-columns: repeat(2, minmax(0, 1fr));
           gap: 4px;
           margin-top: 3px;
           padding-top: 4px;
@@ -780,7 +780,7 @@
           border: 1px solid #e5e8ec;
           border-radius: 3px;
           background: #fafbfc;
-          font-size: 8.5px;
+          font-size: 1em;
           line-height: 1.15;
           break-inside: avoid;
         }
@@ -788,7 +788,7 @@
         .CvPage .compact-history .old-experience-summary strong {
           display: block;
           margin-bottom: 1px;
-          font-size: 8.5px;
+          font-size: 1em;
         }
 
         .CvPage .compact-history .entry:first-of-type {
@@ -798,22 +798,22 @@
 
         .CvPage .compact-history .period {
           margin-bottom: 2px;
-          font-size: 8px;
+          font-size: 1em;
         }
 
         .CvPage .compact-history .period strong {
           display: inline;
           margin: 0;
-          font-size: 8.5px;
+          font-size: 1em;
         }
 
         .CvPage .compact-history .entry h3 {
-          font-size: 10px;
+          font-size: 1em;
           line-height: 1.12;
         }
 
         .CvPage .compact-history .company {
-          font-size: 8.5px;
+          font-size: 1em;
         }
 
         .CvPage .compact-history .entry p:not(.company):not(.stack):not(.role-period) {
@@ -822,7 +822,7 @@
 
         .CvPage .compact-history .stack {
           margin-top: 2px;
-          font-size: 8px;
+          font-size: 1em;
         }
 
         .CvPage .compact-history .role-list {
@@ -836,7 +836,7 @@
         }
 
         .CvPage .compact-history .role-item h4 {
-          font-size: 8.5px;
+          font-size: 1em;
           line-height: 1.1;
         }
 
@@ -845,7 +845,7 @@
         }
 
         .CvPage .education-section .grid-two {
-          grid-template-columns: repeat(4, minmax(0, 1fr));
+          grid-template-columns: repeat(2, minmax(0, 1fr));
           gap: 3px;
         }
 
@@ -860,7 +860,7 @@
         .CvPage .education-section .fact {
           padding: 3px 4px 0;
           border-top: 1px solid #e5e8ec;
-          font-size: 8.5px;
+          font-size: 1em;
           line-height: 1.12;
         }
 
@@ -895,18 +895,18 @@
         .CvPage .chip {
           padding: 2px 5px;
           border-radius: 3px;
-          font-size: 9px;
+          font-size: 1em;
         }
 
         .CvPage .project-grid {
-          grid-template-columns: repeat(4, minmax(0, 1fr));
+          grid-template-columns: repeat(2, minmax(0, 1fr));
           gap: 5px;
         }
 
         .CvPage .project-card {
           padding: 5px 6px;
           border-radius: 3px;
-          font-size: 8.5px;
+          font-size: 1em;
         }
 
         .CvPage .role-list {
@@ -920,13 +920,13 @@
         }
 
         .CvPage .role-item h4 {
-          font-size: 10px;
+          font-size: 1em;
           line-height: 1.15;
         }
 
         .CvPage .role-period {
           margin-top: 0;
-          font-size: 8px;
+          font-size: 1em;
         }
 
         .CvPage .date-screen {

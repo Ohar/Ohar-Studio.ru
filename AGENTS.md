@@ -57,7 +57,8 @@ GitHub Actions is responsible for building the deployed artifact.
    Chrome/Chromium is needed for the PDF test; CHROME_PATH can select a compatible
    browser. For UI changes, check desktop/mobile and EN/RU. Increment the version
    only when requested.
-3. Stage intended source files, commit tersely, and push master.
+3. Stage intended source files and commit tersely. For a requested release or
+   new version tag, follow the versioned release steps below. Otherwise push master.
 4. Follow Deploy production through completion. It installs locked dependencies,
    builds out/, runs tests, checks that generated files are not tracked, packages
    the tested output with a commit marker, validates the archive and uploads it
@@ -76,6 +77,20 @@ HTTP and www redirect to https://ohar-studio.ru/, preserving paths.
 Do not cancel an activation in progress. Actions serializes deployments and
 the server helper holds a per-site lock. Existing releases are immutable;
 rerunning a commit reactivates its existing release.
+
+## Versioned releases
+
+When the user requests a release or a new version tag, run `yarn release`
+from a clean `master` after committing the intended changes. Do not create
+the tag manually or push the changes separately first.
+
+The `release` script in `package.json` runs
+`npm version patch && git push --follow-tags origin master`. It increments
+the patch version in `package.json`, commits the version change, tags that
+commit as `vX.Y.Z`, and pushes `master` with the annotated tags to `origin`.
+
+The push to `master` triggers Deploy production. A tag-only push does not.
+Continue with steps 4–6 under Publishing.
 
 ## Credentials and installed helper
 

@@ -1,6 +1,6 @@
 {
   "name": "ohar-studio.ru",
-  "version": "1.4.9",
+  "version": "1.4.10",
   "private": true,
   "description": "Site ohar.name",
   "packageManager": "yarn@1.22.22",

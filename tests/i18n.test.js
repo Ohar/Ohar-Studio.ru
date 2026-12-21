@@ -48,7 +48,7 @@ test("static HTML defaults to English only on localized pages", async () => {
     ["index.html", "en", "Pavel Lysenko"],
     ["about/index.html", "en", "Elsewhere online"],
     ["portfolio/index.html", "en", "See your army before it hits the tabletop"],
-    ["cv/index.html", "en", "Lead Frontend Developer"],
+    ["cv/index.html", "en", "CV of Pavel Lysenko, Product Engineer / Fullstack Developer"],
     ["tc/index.html", "en", "Trench Crusade: Heretic Legion"],
     ["404.html", "en", "This page does not exist"],
     ["articles/index.html", "ru", "Статьи"],

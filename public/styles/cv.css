@@ -256,32 +256,18 @@
         background: var(--line);
       }
 
-      .CvPage .target {
-        display: grid;
-        grid-template-columns: minmax(0, 1fr);
-        gap: 22px;
-        padding: 18px;
-        background: var(--soft);
-        border: 1px solid var(--line);
-        border-radius: 6px;
-      }
-
-      .CvPage .target h3 {
-        font-size: 22px;
-      }
-
-      .CvPage .target-list {
+      .CvPage .contacts-grid {
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 12px 18px;
         margin-top: 14px;
       }
 
-      .CvPage .target-item {
+      .CvPage .contact-item {
         margin: 0;
       }
 
-      .CvPage .target-item strong {
+      .CvPage .contact-item strong {
         display: block;
         margin-bottom: 3px;
         color: var(--muted);
@@ -289,7 +275,7 @@
         text-transform: uppercase;
       }
 
-      .CvPage .target-item a {
+      .CvPage .contact-item a {
         overflow-wrap: anywhere;
       }
 
@@ -465,7 +451,6 @@
 
         .CvPage .hero,
         .CvPage .entry,
-        .CvPage .target,
         .CvPage .meta,
         .CvPage .grid-two {
           grid-template-columns: 1fr;
@@ -479,7 +464,7 @@
           grid-template-columns: 1fr 1fr;
         }
 
-        .CvPage .target-list,
+        .CvPage .contacts-grid,
         .CvPage .project-grid {
           grid-template-columns: 1fr;
         }
@@ -643,40 +628,11 @@
           margin-top: 7px;
         }
 
-        .CvPage main > .section:first-of-type {
-          display: none;
-        }
-
         .CvPage .section-title {
           gap: 8px;
           margin-bottom: 5px;
           font-size: 14pt;
           break-after: avoid;
-        }
-
-        .CvPage .target {
-          padding: 7px 9px;
-          gap: 3px;
-          border-radius: 3px;
-        }
-
-        .CvPage .target h3 {
-          font-size: 14pt;
-        }
-
-        .CvPage .target .target-list {
-          grid-template-columns: 1.3fr 1fr 1fr;
-          gap: 10px;
-          margin-top: 8px;
-        }
-
-        .CvPage .target .target-item + .target-item {
-          padding-left: 10px;
-          border-left: 1px solid var(--line);
-        }
-
-        .CvPage .target-item strong {
-          font-size: 1em;
         }
 
         .CvPage .contacts {
@@ -699,18 +655,19 @@
           display: none;
         }
 
-        .CvPage .contacts .target-list {
+        .CvPage .contacts .contacts-grid {
           display: flex;
           flex-wrap: wrap;
           gap: 8px;
           margin-top: 0;
         }
 
-        .CvPage .contacts .target-item {
+        .CvPage .contacts .contact-item {
           white-space: nowrap;
         }
 
-        .CvPage .contacts .target-item strong {
+        .CvPage .contacts .contact-item strong {
+          font-size: 1em;
           display: inline;
           margin-right: 3px;
         }
@@ -946,7 +903,6 @@
           display: inline;
         }
 
-        .CvPage .target,
         .CvPage .fact {
           break-inside: avoid;
         }

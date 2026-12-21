@@ -68,39 +68,17 @@ const Hero = ({ data }) => (
   </header>
 )
 
-const TargetList = ({ items }) => (
-  <div className="target-list">
-    {items.map((item) => (
-      <p className="target-item" key={item.label}>
-        <strong>{item.label}</strong>
-        {item.value}
-      </p>
-    ))}
-  </div>
-)
-
 const Contacts = ({ title, contacts }) => (
   <Section title={title} className="contacts">
-    <div className="target-list">
+    <div className="contacts-grid">
       {contacts.map((contact) => (
-        <p className="target-item" key={contact.label}>
+        <p className="contact-item" key={contact.label}>
           <strong>{contact.label}</strong>{" "}
           <SmartLink href={contact.href} external={contact.external}>
             {contact.value}
           </SmartLink>
         </p>
       ))}
-    </div>
-  </Section>
-)
-
-const Target = ({ data }) => (
-  <Section title={data.targetTitle}>
-    <div className="target">
-      <div>
-        <h3>{data.targetRole}</h3>
-        <TargetList items={data.targetItems} />
-      </div>
     </div>
   </Section>
 )
@@ -276,7 +254,6 @@ const CvDocument = ({ data }) => (
   <article className="page">
     <Hero data={data} />
     <Contacts title={data.contactsTitle} contacts={data.contacts} />
-    <Target data={data} />
     <Experience data={data} />
     <Section title={data.educationTitle} className="section education-section">
       <FactGrid items={data.education} />

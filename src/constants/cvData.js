@@ -1,13 +1,15 @@
+const role = 'Product Engineer / Fullstack Developer'
+
 const pageCopy = {
   ru: {
     title: 'Резюме',
-    description: 'Резюме Павла Лысенко, Lead Frontend Developer',
+    description: `Резюме Павла Лысенко, ${role}`,
     print: 'Печать в PDF',
     language: 'Язык резюме',
   },
   en: {
     title: 'CV',
-    description: 'CV of Pavel Lysenko, Lead Frontend Developer',
+    description: `CV of Pavel Lysenko, ${role}`,
     print: 'Print to PDF',
     language: 'CV language',
   },
@@ -16,12 +18,12 @@ const pageCopy = {
 const cvData = {
   ru: {
     name: 'Лысенко Павел',
-    role: 'Fullstack Developer',
+    role,
     salaryLabel: 'Ожидания по зарплате',
     salaries: ['от 200 к ₽ (ТК)', 'от 280 к ₽ (ИП)'],
     summaryLabel: 'О себе',
     summary: [
-      'Fullstack Developer с 14+ годами опыта.',
+      `${role} с 14+ годами опыта.`,
       'Разрабатывал высоконагруженные клиентские приложения для Яндекса, Wildberries и финтех-проектов.',
       'Использую в работе ИИ Codex (OpenAI) для генерация кода, спрайтов, доработок и аудита. Отдельные агентские инструкции и AGENTS.MD в процессе работы дополняю и расширяю правилами проекта для новых агентов.',
       'Специализируюсь на SPA-приложениях, сложной бизнес-логике, удобстве пользователей, производительности и визуализации данных.',
@@ -34,13 +36,6 @@ const cvData = {
       { label: 'Телефон', href: 'tel:+79852685323', value: '+7 (985) 268-53-23' },
       { label: 'Telegram', href: 'https://t.me/Oharr', value: '@Oharr', external: true },
       { label: 'GitHub', href: 'https://github.com/Ohar', value: 'github.com/Ohar', external: true },
-    ],
-    targetTitle: 'Желаемая должность',
-    targetRole: 'Product Engineer / Fullstack Developer',
-    targetItems: [
-      { label: 'Занятость', value: 'Полная, частичная, проектная работа' },
-      { label: 'Формат', value: 'Офис / удалёнка / гибрид' },
-      { label: 'Локация', value: 'Москва' },
     ],
     experienceTitle: 'Опыт работы — 15 лет 2 месяца',
     experience: [
@@ -348,12 +343,12 @@ const cvData = {
   },
   en: {
     name: 'Pavel Lysenko',
-    role: 'Product Engineer / Fullstack Developer',
+    role,
     salaryLabel: 'Salary expectations',
     salaries: ['$3,000 net'],
     summaryLabel: 'About me',
     summary: [
-      'Fullstack Developer with 14+ years of experience in JavaScript, TypeScript, React, and Vue.js.',
+      `${role} with 14+ years of experience in JavaScript, TypeScript, React, and Vue.js.`,
       'I build complex web interfaces, internal platforms, dashboards, browser extensions, and data visualization tools.',
       'I have worked on products for Yandex, Wildberries, fintech companies, and international startups.',
       'My focus areas are SPA architecture, performance optimization, complex business logic, API/OAuth integrations, frontend security (JWT, CORS, XSS), and maintainable frontend systems.',
@@ -365,13 +360,6 @@ const cvData = {
       { label: 'Phone', href: 'tel:+79852685323', value: '+7 (985) 268-53-23' },
       { label: 'Telegram', href: 'https://t.me/Oharr', value: '@Oharr', external: true },
       { label: 'GitHub', href: 'https://github.com/Ohar', value: 'github.com/Ohar', external: true },
-    ],
-    targetTitle: 'Desired position',
-    targetRole: 'Product Engineer / Fullstack Developer',
-    targetItems: [
-      { label: 'Employment', value: 'Full time, part time, project work' },
-      { label: 'Format', value: 'Office / remote / hybrid' },
-      { label: 'Location', value: 'Moscow; open to relocation' },
     ],
     experienceTitle: 'Work experience - 15 years 2 months',
     experience: [

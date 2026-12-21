@@ -105,15 +105,24 @@ const Target = ({ data }) => (
   </Section>
 )
 
-const Period = ({ screenDate, printDate, duration }) => (
-  <div className="period">
-    <strong>
-      <span className="date-screen">{screenDate}</span>
-      <span className="date-print">{printDate}</span>
-    </strong>
-    {duration}
-  </div>
-)
+const Period = ({ screenDate, printDate, duration }) => {
+  const { language } = useLanguage()
+  const [start, end] = printDate.split(/\s+[-–—]\s+/)
+
+  return (
+    <div className="period">
+      <strong>
+        <span className="date-screen">{screenDate}</span>
+        <span className="date-print">
+          {language === "ru" ? "С" : "From"} {start}
+          <br />
+          {language === "ru" ? "По" : "To"} {end}
+        </span>
+      </strong>
+      {duration}
+    </div>
+  )
+}
 
 const Company = ({ entry }) => (
   <p className="company">
